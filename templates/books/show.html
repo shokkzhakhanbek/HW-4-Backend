@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ book.title }}{% endblock %}
+
+{% block content %}
+<h2>{{ book.title }}</h2>
+
+<ul class="list-group mb-3">
+  <li class="list-group-item"><b>Author:</b> {{ book.author }}</li>
+  <li class="list-group-item"><b>Year:</b> {{ book.year }}</li>
+  <li class="list-group-item"><b>Total pages:</b> {{ book.total_pages }}</li>
+  <li class="list-group-item"><b>Genre:</b> {{ book.genre }}</li>
+</ul>
+
+<a class="btn btn-secondary" href="/books">Back</a>
+{% endblock %}
